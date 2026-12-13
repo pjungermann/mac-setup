@@ -7,7 +7,7 @@ claudectl = "cargo:claudectl"
 
 [tools]
 abtop = "0.2.3"
-checkov = "3.4.14"
+checkov = "3.4.15"
 claudectl = "0.32.0"
 go = "1.27.5"
 gradle = "9.9.4"
